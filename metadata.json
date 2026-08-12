@@ -1,0 +1,8 @@
+{
+  "name": "Windmill Builder",
+  "description": "An interactive educational physics game for children to design, build, and balance windmills for grain milling, electricity, water pumping, and fun experiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
